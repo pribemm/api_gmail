@@ -21,7 +21,7 @@ Este repositório contém scripts Python para trabalhar com a API do Gmail:
 3. Biblioteca Google API Client e dependências:
 
 ```bash
-pip install google-auth google-auth-oauthlib google-api-python-client click
+git stat
 ```
 
 ## Configuração
