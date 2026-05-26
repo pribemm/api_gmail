@@ -1,0 +1,6 @@
+typing_extensions==4.10.0
+yt-dlp==2024.4.9
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+click==8.4.1
